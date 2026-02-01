@@ -1,0 +1,22 @@
+{
+  "name": "wipro-smart-lights",
+  "version": "1.0.0",
+  "description": "Custom Wipro Smart Lights Control Script",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "discover": "node src/discover.js",
+    "control": "node src/control.js",
+    "dev": "node src/app.js"
+  },
+  "keywords": ["wipro", "smart-lights", "home-automation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "chalk": "^4.1.2",
+    "node-fetch": "^2.7.0"
+  }
+}
